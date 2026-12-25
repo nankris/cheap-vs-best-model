@@ -1,7 +1,7 @@
 {
   "command": [
     "/usr/local/bin/python",
-    "/workspace/work/tig/017c5-codex-ladder-cost/scripts/isolate.py",
+    "codex-ladder-cost/scripts/isolate.py",
     "/tmp/017c5-7w3py0ct",
     "codex",
     "exec",
